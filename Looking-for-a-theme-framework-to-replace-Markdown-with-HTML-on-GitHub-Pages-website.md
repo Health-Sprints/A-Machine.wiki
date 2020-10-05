@@ -6,10 +6,10 @@ Many Jekyll and Hugo templates say they can render HTML files, but so far I have
 
 We also find that Markdown conversions default back to part HTML when encountering tables or complex artifacts.
 
-Here are example websites using Jekyll and a Hugo framework that we already use:
+Here are example websites using the Jekyll framework that we already use:
 
 * Jekyll - https://akademie-oeffentliches-gesundheitswesen.github.io/SpDi/ 
-* Hugo - https://independent-sage.github.io/Should-Schools-Reopen/#/ 
+* Jekyll - https://github.com/akademie-oeffentliches-gesundheitswesen/krisenmanagment
 
 Here are example of HTML and XHTML (unzipped EPUB):
 
