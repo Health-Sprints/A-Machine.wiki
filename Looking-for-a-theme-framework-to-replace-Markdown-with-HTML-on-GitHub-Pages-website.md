@@ -1,4 +1,4 @@
-## Looking for a template framework to replace Markdown with HTML on GitHub Pages website!
+## Looking for a theme framework to replace Markdown with HTML on GitHub Pages website!
 
 We are looking for a template framework that will render HTML files on GitHub Pages similar to how we do it now with Markdown. See current [Hugo](https://independent-sage.github.io/Should-Schools-Reopen/#/) Markdown example.
 
