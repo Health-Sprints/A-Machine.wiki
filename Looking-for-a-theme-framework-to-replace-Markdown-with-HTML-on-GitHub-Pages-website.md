@@ -1,6 +1,4 @@
-## Looking for a theme framework to replace Markdown with HTML on GitHub Pages website!
-
-We are looking for a template framework that will render HTML files on GitHub Pages similar to how we do it now with Markdown. See current [Hugo](https://independent-sage.github.io/Should-Schools-Reopen/#/) Markdown example.
+We are looking for a theme framework that will render HTML files on GitHub Pages similar to how we do it now with Markdown. See current [Hugo](https://independent-sage.github.io/Should-Schools-Reopen/#/) Markdown example.
 
 We want to swap out the use of Markdown files on GitHub Pages as it seems like an unnecessary to be converting from HTML or XHTML (unzipped EPUB)[that we get from Fidus Writer] to Markdown that then has to be processed by Jekyll or Hugo back into HTML for a website.
 
